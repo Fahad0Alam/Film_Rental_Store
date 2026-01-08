@@ -1,0 +1,35 @@
+﻿@page
+@model DashboardModel
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<link rel="stylesheet" href="~/css/site.css" />
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h2>FILM RENTAL STORE</h2>
+
+        <ul>
+            <li><a href="Actor">Actor</a></li>
+            <li><a href="#">Films</a></li>
+            <li><a href="#">Customers</a></li>
+            <li><a href="#">Staff</a></li>
+            <li><a href="#">Store</a></li>
+            <li><a href="#">Inventory</a></li>
+            <li><a href="#">Rental</a></li>
+            <li><a href="#">Payment</a></li>
+        </ul>
+
+        <a class="logout" href="/Account/Login">Logout</a>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="content">
+        <h1>Welcome, @Model.Username</h1>
+        <p>Please select a section from the menu.</p>
+    </main>
+
+</div>

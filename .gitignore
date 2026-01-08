@@ -1,0 +1,30 @@
+
+.vs/
+ 
+# Ignore build outputs
+bin/
+obj/
+ 
+# Ignore user-specific files
+*.user
+*.suo
+ 
+# Ignore temporary files
+*.log
+*.tmp
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+*.sln.docstates
+Debug/
+Release/
+x64/
+x86/
+packages/
+*.nupkg
+*.env
+appsettings.*.json
+web.*.config
+.vscode/
+.idea/

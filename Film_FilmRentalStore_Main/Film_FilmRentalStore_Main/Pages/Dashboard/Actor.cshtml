@@ -1,0 +1,62 @@
+﻿@page
+@model FilmRentalStoreProject.Pages.Dashboard.ActorModel
+
+@{
+    ViewData["Title"] = "Actors";
+}
+
+<link rel="stylesheet" href="~/css/site.css" />
+
+<main class="content">
+    <div class="actor-page">
+        <h1>Actors</h1>
+
+        <!-- ACTIONS -->
+        <div class="actor-actions">
+            <a asp-page="/Dashboard/Actor" class="btn">
+                Get All Actors Details
+            </a>
+        </div>
+
+        <!-- SEARCH -->
+        <form method="get" class="actor-search">
+            <input name="Actors" placeholder="Get All Actors" />
+            <button type="submit">Search</button>
+        </form>
+
+        <form method="get" class="actor-search">
+            <input name="firstName" placeholder="Search by First Name" />
+            <button type="submit">Search</button>
+        </form>
+
+        <form method="get" class="actor-search">
+            <input name="lastName" placeholder="Search by Last Name" />
+            <button type="submit">Search</button>
+        </form>
+
+        <!-- TABLE -->
+        @if (Model.ShowTable)
+        {
+            <table class="actor-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>First Name</th>
+                        <th>Last Name</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var actor in Model.Actors)
+                    {
+                        <tr>
+                            <td>@actor.ActorId</td>
+                            <td>@actor.FirstName</td>
+                            <td>@actor.LastName</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        }
+    </div>
+</main>
+
